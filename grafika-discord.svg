@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="234" viewBox="0 0 520 234" font-family="Arial, sans-serif">
- <defs>
- <radialGradient id="glow" cx="80%" cy="40%" r="66%"><stop stop-color="#285148"/><stop offset="1" stop-color="#0d2023"/></radialGradient>
- <pattern id="cells" width="104" height="60" patternUnits="userSpaceOnUse"><path d="M17 0h35l17 30-17 30H17L0 30Zm52 30h35" fill="none" stroke="#ffe498" stroke-opacity=".13" stroke-width="1.5"/></pattern>
- </defs>
- <style>@media(prefers-reduced-motion:no-preference){.float{animation:float 4s ease-in-out infinite}.dash{animation:dash 8s linear infinite}.blink{animation:blink 2s ease-in-out infinite}}@keyframes float{50%{transform:translateY(-13px)}}@keyframes dash{to{stroke-dashoffset:-180}}@keyframes blink{50%{opacity:.3}}</style>
- <clipPath id="frame"><rect width="520" height="234" rx="28"/></clipPath><g clip-path="url(#frame)"><rect width="100%" height="100%" fill="url(#glow)"/><path d="M24 3Q24 23 43 23Q24 23 24 44Q24 23 4 23Q24 23 24 3ZM38 2v10m-5-5h10M8 34v9m-4-4h9" transform="translate(36 30) scale(1.25)" stroke="#ffc443" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M443 69l32-32m-31 0h31v31" fill="none" stroke="#a2c5bd" stroke-width="4"/><text x="39" y="146" font-size="42" fill="#fff8e9" font-weight="700" >Grafika</text><text x="39" y="195" font-size="27" fill="#d0e3db" font-weight="400" >Logo, banery i animacje</text></g></svg>

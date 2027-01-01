@@ -1,26 +1,25 @@
 <p align="center">
-  <a href="https://ziomexdev.github.io/honeycode/"><picture>
-    <source media="(max-width: 600px)" srcset="./vizek-mobile.svg">
-    <img width="100%" src="./vizek.svg" alt="Vizek, współwłaściciel HoneyCode · @realvizek">
-  </picture></a>
+  <img src="assets/overglow-banner.svg" alt="Overglow by Vizek. A native Spotify client for Windows, macOS and Linux. Currently in development." width="100%">
 </p>
 
-<a href="https://ziomexdev.github.io/honeycode/#cennik"><img width="100%" src="./oferta.svg" alt="Oferta HoneyCode"></a>
+# Hey, I’m Vizek.
 
-<p align="center">
-  <a href="https://ziomexdev.github.io/honeycode/boty-discord.html"><img width="260" src="./boty-discord.svg" alt="Boty Discord – Zgłoszenia, sklepy i moderacja"></a>
-  <a href="https://ziomexdev.github.io/honeycode/strony-www.html"><img width="260" src="./strony-www.svg" alt="Strony WWW – Wizytówki i sklepy online"></a>
-  <a href="https://ziomexdev.github.io/honeycode/grafika-discord.html"><img width="260" src="./grafika-discord.svg" alt="Grafika – Logo, banery i animacje"></a>
-</p>
+I build desktop software with a focus on sound, visuals and the details that make an app feel good to use. My current project is **Overglow**, a native Spotify client written in Rust.
 
-<a href="https://ziomexdev.github.io/honeycode/#portfolio"><img width="100%" src="./portfolio.svg" alt="Realizacje HoneyCode"></a>
+### Music, with a little more atmosphere.
 
-<p align="center">
-  <a href="https://ziomexdev.github.io/honeycode/#portfolio"><img width="260" src="./havoc.svg" alt="HavocShop – Zamówienia i płatności"></a>
-  <a href="https://ziomexdev.github.io/honeycode/#portfolio"><img width="260" src="./void.svg" alt="VoidDLC – Strona produktu"></a>
-  <a href="https://ziomexdev.github.io/honeycode/#portfolio"><img width="260" src="./rivals.svg" alt="RivalsEdit – Bot dla społeczności"></a>
-</p>
+Overglow brings a glass-inspired interface, customizable themes, synced lyrics and audio controls to **Windows, macOS and Linux**.
 
+| The experience | The foundation |
+| :--- | :--- |
+| Glass-inspired visuals and personal themes | Native desktop app built in Rust |
+| Synced lyrics and audio controls | Built on the work of Rustify and the wider Rust community |
+| Windows, macOS and Linux | Independent project by Vizek |
 
+**Currently in development.** The repository and release builds are private while I prepare the project for release.
 
-<a href="https://discord.gg/honeycode"><img width="100%" src="./discord.svg" alt="Porozmawiajmy o Twoim projekcie na Discordzie HoneyCode"></a>
+---
+
+[GitHub · @realvizek](https://github.com/realvizek)
+
+<sub>Overglow is an independent project and is not affiliated with or endorsed by Spotify.</sub>

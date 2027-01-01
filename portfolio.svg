@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="76" viewBox="0 0 1100 76" font-family="Arial, sans-serif">
- <defs>
- <radialGradient id="glow" cx="80%" cy="40%" r="66%"><stop stop-color="#285148"/><stop offset="1" stop-color="#0d2023"/></radialGradient>
- <pattern id="cells" width="104" height="60" patternUnits="userSpaceOnUse"><path d="M17 0h35l17 30-17 30H17L0 30Zm52 30h35" fill="none" stroke="#ffe498" stroke-opacity=".13" stroke-width="1.5"/></pattern>
- </defs>
- <style>@media(prefers-reduced-motion:no-preference){.float{animation:float 4s ease-in-out infinite}.dash{animation:dash 8s linear infinite}.blink{animation:blink 2s ease-in-out infinite}}@keyframes float{50%{transform:translateY(-13px)}}@keyframes dash{to{stroke-dashoffset:-180}}@keyframes blink{50%{opacity:.3}}</style>
- <clipPath id="frame"><rect width="1100" height="76" rx="28"/></clipPath><g clip-path="url(#frame)"><rect width="100%" height="100%" fill="url(#glow)"/><path stroke="#ba8b30" stroke-width="2" d="M25 38H316M784 38H1075"/><text x="550" y="50" font-size="35" fill="#fff2ca" font-weight="700" text-anchor="middle">Realizacje HoneyCode</text></g></svg>
